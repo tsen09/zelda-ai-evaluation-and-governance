@@ -221,3 +221,64 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PyCharm project files
+.idea/
+
+# ============================================================================
+# Research & Experimentation
+# ============================================================================
+
+# Python virtual environments
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IPython artifacts
+.ipython/
+
+# Research-generated artifacts
+research/**/outputs/
+research/**/results/
+research/**/artifacts/
+research/**/logs/
+research/**/cache/
+research/**/checkpoints/
+
+# Model weights
+research/**/*.safetensors
+research/**/*.gguf
+research/**/*.ckpt
+research/**/*.pt
+research/**/*.pth
+
+# ============================================================================
+# Frontend
+# ============================================================================
+
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+
+# Frontend environment overrides
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# TypeScript
+*.tsbuildinfo
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment variables and secrets
+.env.*
+!.env.example
+/backend/tests/quick_tests/
+
+# logs
+logs/
